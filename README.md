@@ -18,7 +18,7 @@ A curated list of awesome Ash Framework extensions, layers and resources.
 
 * [Ash Framework Official Website](https://ash-hq.org/) - The official Ash Project website.
 * [Ash Framework Official Documentation](https://hexdocs.pm/ash/readme.html) - The official Ash Manual.
-* [Ash Framework Github](https://github.com/ash-project/ash) ⭐ 2,572 | 🐛 104 | 🌐 Elixir | 📅 2026-11-20 - The offial Ash Framework Project on Github.
+* [Ash Framework Github](https://github.com/ash-project/ash) ⭐ 2,572 | 🐛 102 | 🌐 Elixir | 📅 2026-11-22 - The offial Ash Framework Project on Github.
 
 ## Tools
 
@@ -34,7 +34,7 @@ A curated list of awesome Ash Framework extensions, layers and resources.
 
 ### Data Layer
 
-* [ash\_postgres](https://github.com/ash-project/ash_postgres) ⭐ 191 | 🐛 26 | 🌐 Elixir | 📅 2026-11-16 - The PostgreSQL data layer for Ash Framework.
+* [ash\_postgres](https://github.com/ash-project/ash_postgres) ⭐ 191 | 🐛 27 | 🌐 Elixir | 📅 2026-11-16 - The PostgreSQL data layer for Ash Framework.
 * [ash\_sqlite](https://github.com/ash-project/ash_sqlite) ⭐ 32 | 🐛 3 | 🌐 Elixir | 📅 2026-11-01 - The SQLite data layer for Ash Framework.
 * [ash\_csv](https://github.com/ash-project/ash_csv) ⭐ 16 | 🐛 0 | 🌐 Elixir | 📅 2026-10-25 - The CSV data layer for Ash Framework.
 * [ash\_neo4j](https://github.com/diffo-dev/ash_neo4j/) ⭐ 16 | 🐛 40 | 🌐 Elixir | 📅 2026-06-27 - Ash Neo4j datalayer.
@@ -54,7 +54,7 @@ A curated list of awesome Ash Framework extensions, layers and resources.
 ### other
 
 * [ash\_admin](https://github.com/ash-project/ash_admin) ⭐ 182 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-20 - Super-admin UI dashboard for Ash Framework applications, built with Phoenix LiveView.
-* [ash\_authentication](https://github.com/team-alembic/ash_authentication) ⭐ 170 | 🐛 8 | 🌐 Elixir | 📅 2026-11-20 - Ash Authentication framework.
+* [ash\_authentication](https://github.com/team-alembic/ash_authentication) ⭐ 170 | 🐛 9 | 🌐 Elixir | 📅 2026-11-23 - Ash Authentication framework.
 * [ash\_phoenix](https://github.com/ash-project/ash_phoenix) ⭐ 168 | 🐛 3 | 🌐 Elixir | 📅 2026-11-07 - Utilities for integrating Ash and Phoenix.
 * [ash\_events](https://github.com/ash-project/ash_events) ⭐ 49 | 🐛 5 | 🌐 Elixir | 📅 2026-11-02 - Event-architecture extension for Ash.
 * [ash\_oban](https://github.com/ash-project/ash_oban) ⭐ 43 | 🐛 1 | 🌐 Elixir | 📅 2026-11-05 - Extension for integrating Ash resources with Oban.
@@ -65,7 +65,7 @@ A curated list of awesome Ash Framework extensions, layers and resources.
 * [ash\_archival](https://github.com/ash-project/ash_archival) ⭐ 27 | 🐛 0 | 🌐 Elixir | 📅 2026-11-01 - Ash extension to implement archival (soft deletion) for resources.
 * [ash\_rate\_limiter](https://github.com/ash-project/ash_rate_limiter) ⭐ 19 | 🐛 0 | 🌐 Elixir | 📅 2026-11-01 - Rate limiting for Ash Framework.
 * [ash\_money](https://github.com/ash-project/ash_money) ⭐ 17 | 🐛 0 | 🌐 Elixir | 📅 2026-11-18 - Money handling for Ash Framework.
-* [ash\_ops](https://github.com/ash-project/ash_ops) ⭐ 15 | 🐛 1 | 🌐 Elixir | 📅 2026-11-01 - Ash extension which generates mix tasks for actions.
+* [ash\_ops](https://github.com/ash-project/ash_ops) ⭐ 15 | 🐛 0 | 🌐 Elixir | 📅 2026-11-23 - Ash extension which generates mix tasks for actions.
 * [ash\_circuit\_breaker](https://github.com/christianalexander/ash_circuit_breaker) ⭐ 10 | 🐛 2 | 🌐 Elixir | 📅 2026-02-05 - Protects applications from cascading failures by adding circuit breaker functionality to actions.
 
 ### Phoenix LiveView Components
@@ -130,4 +130,4 @@ To the extent possible under law, the contributors have waived all copyright and
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-22._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
