@@ -17,8 +17,8 @@
                 "id": 213407521,
                 "language": "Elixir",
                 "license": null,
-                "last_commit": "2026-11-24T22:37:03Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-24T22:46:35Z",
+                "open_issues": 27,
                 "owner": "ash-project",
                 "repo": "ash_postgres",
                 "stars": 191,
@@ -145,7 +145,7 @@
                 "id": 260571487,
                 "language": "Elixir",
                 "license": null,
-                "last_commit": "2026-11-04T07:20:17Z",
+                "last_commit": "2026-11-25T00:24:23Z",
                 "open_issues": 17,
                 "owner": "ash-project",
                 "repo": "ash_graphql",
@@ -359,7 +359,7 @@
                 "id": 698388260,
                 "language": "Elixir",
                 "license": null,
-                "last_commit": "2026-11-02T18:52:57Z",
+                "last_commit": "2026-11-25T00:24:18Z",
                 "open_issues": 5,
                 "owner": "ash-project",
                 "repo": "ash_events",
@@ -786,7 +786,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T22:43:56.519Z",
+    "last_updated": "2026-11-25T21:57:20.750Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Ash Framework extensions, layers and resources. ",
