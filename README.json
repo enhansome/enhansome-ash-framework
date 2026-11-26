@@ -17,8 +17,8 @@
                 "id": 213407521,
                 "language": "Elixir",
                 "license": null,
-                "last_commit": "2026-11-24T22:46:35Z",
-                "open_issues": 27,
+                "last_commit": "2026-11-25T22:15:40Z",
+                "open_issues": 28,
                 "owner": "ash-project",
                 "repo": "ash_postgres",
                 "stars": 191,
@@ -170,7 +170,7 @@
                 "id": 214500969,
                 "language": "Elixir",
                 "license": null,
-                "last_commit": "2026-11-24T21:29:18Z",
+                "last_commit": "2026-11-26T20:27:48Z",
                 "open_issues": 16,
                 "owner": "ash-project",
                 "repo": "ash_json_api",
@@ -673,7 +673,7 @@
             "id": 123320660,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-22T02:19:25Z",
+            "last_commit": "2026-11-26T21:18:32Z",
             "open_issues": 134,
             "owner": "orcasound",
             "repo": "orcasite",
@@ -786,7 +786,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T21:57:20.750Z",
+    "last_updated": "2026-11-26T21:53:29.298Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Ash Framework extensions, layers and resources. ",
