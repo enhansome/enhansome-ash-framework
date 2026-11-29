@@ -61,6 +61,27 @@
             },
             {
               "node_type": "item",
+              "title": "ash_neo4j",
+              "description": "Ash Neo4j datalayer.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Ash Neo4j datalayer",
+                "homepage": null,
+                "id": 968472588,
+                "language": "Elixir",
+                "license": null,
+                "last_commit": "2026-06-27T12:36:29Z",
+                "open_issues": 40,
+                "owner": "diffo-dev",
+                "repo": "ash_neo4j",
+                "stars": 17,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T22:36:05.499Z"
+            },
+            {
+              "node_type": "item",
               "title": "ash_csv",
               "description": "The CSV data layer for Ash Framework.",
               "children": [],
@@ -81,27 +102,6 @@
                   "csv",
                   "elixir"
                 ]
-              },
-              "first_seen": "2026-08-28T22:36:05.499Z"
-            },
-            {
-              "node_type": "item",
-              "title": "ash_neo4j",
-              "description": "Ash Neo4j datalayer.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Ash Neo4j datalayer",
-                "homepage": null,
-                "id": 968472588,
-                "language": "Elixir",
-                "license": null,
-                "last_commit": "2026-06-27T12:36:29Z",
-                "open_issues": 40,
-                "owner": "diffo-dev",
-                "repo": "ash_neo4j",
-                "stars": 16,
-                "topics": []
               },
               "first_seen": "2026-08-28T22:36:05.499Z"
             },
@@ -307,8 +307,8 @@
                 "id": 542291437,
                 "language": "Elixir",
                 "license": null,
-                "last_commit": "2026-11-28T13:25:49Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-29T15:44:26Z",
+                "open_issues": 5,
                 "owner": "team-alembic",
                 "repo": "ash_authentication",
                 "stars": 170,
@@ -786,7 +786,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:31:10.359Z",
+    "last_updated": "2026-11-29T20:51:28.770Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Ash Framework extensions, layers and resources. ",

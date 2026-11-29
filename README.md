@@ -36,8 +36,8 @@ A curated list of awesome Ash Framework extensions, layers and resources.
 
 * [ash\_postgres](https://github.com/ash-project/ash_postgres) ⭐ 191 | 🐛 28 | 🌐 Elixir | 📅 2026-11-28 - The PostgreSQL data layer for Ash Framework.
 * [ash\_sqlite](https://github.com/ash-project/ash_sqlite) ⭐ 32 | 🐛 3 | 🌐 Elixir | 📅 2026-11-24 - The SQLite data layer for Ash Framework.
+* [ash\_neo4j](https://github.com/diffo-dev/ash_neo4j/) ⭐ 17 | 🐛 40 | 🌐 Elixir | 📅 2026-06-27 - Ash Neo4j datalayer.
 * [ash\_csv](https://github.com/ash-project/ash_csv) ⭐ 16 | 🐛 0 | 🌐 Elixir | 📅 2026-11-24 - The CSV data layer for Ash Framework.
-* [ash\_neo4j](https://github.com/diffo-dev/ash_neo4j/) ⭐ 16 | 🐛 40 | 🌐 Elixir | 📅 2026-06-27 - Ash Neo4j datalayer.
 * [ash\_blog](https://github.com/ash-project/ash_blog) ⚠️ Archived - A Blog data layer backed by markdown files.
 
 ### API
@@ -54,7 +54,7 @@ A curated list of awesome Ash Framework extensions, layers and resources.
 ### other
 
 * [ash\_admin](https://github.com/ash-project/ash_admin) ⭐ 182 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-24 - Super-admin UI dashboard for Ash Framework applications, built with Phoenix LiveView.
-* [ash\_authentication](https://github.com/team-alembic/ash_authentication) ⭐ 170 | 🐛 7 | 🌐 Elixir | 📅 2026-11-28 - Ash Authentication framework.
+* [ash\_authentication](https://github.com/team-alembic/ash_authentication) ⭐ 170 | 🐛 5 | 🌐 Elixir | 📅 2026-11-29 - Ash Authentication framework.
 * [ash\_phoenix](https://github.com/ash-project/ash_phoenix) ⭐ 168 | 🐛 3 | 🌐 Elixir | 📅 2026-11-27 - Utilities for integrating Ash and Phoenix.
 * [ash\_events](https://github.com/ash-project/ash_events) ⭐ 49 | 🐛 5 | 🌐 Elixir | 📅 2026-11-25 - Event-architecture extension for Ash.
 * [ash\_oban](https://github.com/ash-project/ash_oban) ⭐ 43 | 🐛 1 | 🌐 Elixir | 📅 2026-11-05 - Extension for integrating Ash resources with Oban.
@@ -130,4 +130,4 @@ To the extent possible under law, the contributors have waived all copyright and
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
